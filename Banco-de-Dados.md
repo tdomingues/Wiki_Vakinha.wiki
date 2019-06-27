@@ -1,0 +1,1 @@
+Parte do banco de dados.
