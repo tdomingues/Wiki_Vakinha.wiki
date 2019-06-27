@@ -1,4 +1,4 @@
-![Logo](http://pt-br.tinypic.com/r/2vxf19d/9)
+![Logo](http://i63.tinypic.com/2vxf19d.png)
 
 ###  O Projeto foi desenvolvido na disciplina de Integradora II, ministrada pela professora Alessandra Dutra, para a empresa convidada Vakinha, tem como finalidade apresentar um Dashboard com consultas personalizadas de diversas tabelas de dados.
 
