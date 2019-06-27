@@ -40,7 +40,7 @@ Como a vaquinha XXX está em relação a média do site? <X>
 * DOCUMENTAÇÃO ARQUITETURA (WIKI, GITHUB)
 
 
-4ª Entrega 
+## 4ª Entrega 
 * Exportar o PDF.
 * Ajustar Layout
 * Wiki(Sprints, Arquitetura, banco de dados, read da estrutura) Gitlab
